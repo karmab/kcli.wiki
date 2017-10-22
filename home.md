@@ -1,28 +1,6 @@
 We use this so far for detailed release notes tracking.      
+Note that starting from version9, each release gets its own changelog page
 
-# Changelog
-
-## 9.3 (2017-10-21)
-
-- support for repo and products in the web version
-- allow to specify a plan name when deploying a product
-
-## 9.2 (2017-10-20)
-
-- added clean parameter to kcli product to remove downloaded plan
-
-## 9.1 (2017-10-20)
-
-- improved repo handling
-- full KMETA list from my github repo
-- merged copr and packagecloud plans ( only usefull for me, as this is what i use to build rpm and deb)
-
-## 9.0 (2017-10-20)
-
-- products and repo support to leverage plans and make them easier to use
-- helm plan
-- fission plan
-- allow minimal syntax in config.yml to specify default values but implicitly using the local hypervisor
 
 ## 8.12 (2017-10-06)
 
