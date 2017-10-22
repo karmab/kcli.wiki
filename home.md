@@ -1,4 +1,4 @@
-We use this so far for detailed release notes tracking.      
+I use this so far for detailed release notes tracking.      
 *Note that starting from version9, each release gets its dedicated changelog page*
 
 
