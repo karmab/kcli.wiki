@@ -1,5 +1,5 @@
 We use this so far for detailed release notes tracking.      
-*Note that starting from version9, each release gets its own changelog page*
+*Note that starting from version9, each release gets its dedicated changelog page*
 
 
 ## 8.12 (2017-10-06)
