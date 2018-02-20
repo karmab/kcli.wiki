@@ -1,1 +1,1 @@
-[Latest Release](https://github.com/karmab/kcli/wiki/10.5)
+[Latest Release](https://github.com/karmab/kcli/wiki/10.6)
